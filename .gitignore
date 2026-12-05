@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+answers/
+voices/
+neural_test/
+*.tmp
+*.part
+*.ytdl
+original.mp4
+source.f136.mp4
+source.f140.m4a
+sample_dub.mp4
+sample_voice.wav
+voice-test.mp3
